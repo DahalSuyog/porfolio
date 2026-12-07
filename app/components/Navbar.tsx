@@ -11,6 +11,7 @@ const LINKS = [
   { href: "/#experience", label: "Experience" },
   { href: "/#skills", label: "Skills" },
   { href: "/#education", label: "Education" },
+  { href: "/resume", label: "Resume", match: "/resume" },
 ];
 
 export default function Navbar() {
