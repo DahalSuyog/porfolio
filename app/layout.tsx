@@ -38,10 +38,10 @@ export default function RootLayout({
       <head>
         {/* Lets CSS hide content for reveal animations only when JS will run them */}
         <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js')" }} />
-        {/* Only the four icons the site uses, so the font stays small */}
+        {/* Only the icons the site uses, so the font stays small */}
         {/* eslint-disable-next-line @next/next/no-page-custom-font, @next/next/google-font-display -- icon fonts need "block" so ligature names never flash */}
         <link
-          href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..24,400,0,0&icon_names=arrow_back,check,close,content_copy&display=block"
+          href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..24,400,0,0&icon_names=arrow_back,check,close,content_copy,download,open_in_new&display=block"
           rel="stylesheet"
         />
       </head>
